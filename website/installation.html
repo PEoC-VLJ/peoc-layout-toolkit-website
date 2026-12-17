@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Install, upgrade, roll back and uninstall the PEoC Extractor KLayout plug-in on Windows." name="description"/><meta content="light" name="color-scheme"/><title>Installation | PEoC Extractor</title><link href="assets/style.css" rel="stylesheet"/></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="index.html"><span aria-hidden="true" class="logo">PE</span><span class="brand-text">PEoC Extractor</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="background.html">Background</a><a href="manual.html">Manual</a><a href="examples.html">Examples</a><a href="design-insights.html">Design Discussion</a><a href="validation.html">Validation &amp; Results</a><a href="demonstration.html">Demonstration</a><a href="development-workflow.html">Development Workflow</a><a href="references.html">References</a><a aria-current="page" href="installation.html">Installation</a></nav></div></header><section class="pagehead"><div class="wrap"><div class="eyebrow">PEoC Extractor / Installation</div><h1>Installation</h1><p>Install, upgrade, roll back and uninstall the KLayout plug-in on Windows.</p></div></section><div class="wrap content"><aside aria-label="Page contents" class="toc"><strong>On this page</strong><a href="#status">Release status</a><a href="#requirements">Requirements</a><a href="#install">Fresh install</a><a href="#upgrade">Upgrade and rollback</a><a href="#uninstall">Uninstall</a><a href="#collaborators">Collaborators with a clone</a></aside><main id="main">
+<h2 id="status">Release status</h2>
+<div class="note caution"><p><strong>v0.5.0rc7 is prepared and under review; its packages are not published yet.</strong> Do not look for rc7 downloads until the release is announced. The latest published candidate is <strong>v0.5.0rc6</strong>, which offers Manual probes and Metal3 optimisation. The steps below are the same for both; once rc7 is published, its release notes give the file names and checksums. Access to the packages and the source repository is currently restricted to authorised collaborators.</p></div>
+<h2 id="requirements">Requirements</h2>
+<ul>
+<li>Windows (reference environment). Other operating systems are not established.</li>
+<li>KLayout 0.30.x (reference 0.30.12) with its embedded Python and numpy/scipy.</li>
+<li>CPython 3.10 or later (reference 3.13) with numpy, scipy and klayout, for the background workers.</li>
+<li>For MOSFET mode: the pinned ngspice + PSP103 runtime, built locally as described in the repository runtime guide. Check it with <code>python tools/runtime/verify_psp_runtime.py</code>; it must report <code>AVAILABLE</code>.</li>
+</ul>
+<h2 id="install">Fresh install</h2>
+<ol>
+<li>Check the downloads: in PowerShell, <code>Get-FileHash &lt;file&gt;</code> must equal the value in <code>SHA256SUMS.txt</code> for the source ZIP, the macro and the release manifest.</li>
+<li>Extract the ZIP to a permanent folder, for example <code>C:\PEoC\peoc-layout-toolkit-&lt;version&gt;</code>.</li>
+<li>Close KLayout. Back up any existing <code>%USERPROFILE%\KLayout\pymacros\PEoC_Probe_Resistance.lym</code>, then copy the macro there.</li>
+<li>Point the plug-in at the folder: <code>[Environment]::SetEnvironmentVariable('PEOC_REPO', 'C:\PEoC\peoc-layout-toolkit-&lt;version&gt;', 'User')</code></li>
+<li>Start KLayout and open <strong>Tools &gt; Power-transistor resistance extractor</strong>. The window title shows the version. In rc7 the <strong>Workflow</strong> selector lists four workflows; the fifth, Metal3 optimisation, is a tab.</li>
+</ol>
+<h2 id="upgrade">Upgrade and rollback</h2>
+<p><strong>Upgrade.</strong> Repeat steps 1–4 for a new folder and keep the old folder. The macro is unchanged between rc6 and rc7, so changing <code>PEOC_REPO</code> is the actual switch. KLayout settings and co-design job records are kept.</p>
+<p><strong>Rollback.</strong> Point <code>PEOC_REPO</code> back at the previous folder and restart KLayout; the title shows the previous version.</p>
+<h2 id="uninstall">Uninstall</h2>
+<p>Delete the macro file and the <code>PEOC_REPO</code> user variable, then delete the extracted folder.</p>
+<h2 id="collaborators">Collaborators with a repository clone</h2>
+<p>Authorised collaborators can update a clean clone with a fast-forward pull of the integration branch and restart KLayout. The clone also contains demonstration layouts that are not redistributed in the release package.</p>
+<p>The verification of these steps for rc7 (disposable KLayout homes, upgrade from rc6, rollback, uninstall) is part of the release review. See <a href="manual.html#rc7-workflows">the five workflows</a> for what to do next.</p>
+</main></div><footer><div class="wrap"><div><strong>PEoC Extractor</strong><br/>academic prototype · documents v0.5.0rc7 (release under review) · latest published v0.5.0rc6<br/>Not silicon-validated · Not for sign-off</div><div><a href="references.html">References &amp; provenance</a> · <a href="validation.html#known-limitations">Limitations</a><br/>Developed in the context of the KU Leuven Power Electronics on Chip course.<br/>Not an official university or foundry product.</div></div></footer></body></html>
