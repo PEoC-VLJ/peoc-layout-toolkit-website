@@ -1,0 +1,102 @@
+[
+ {
+  "file": "rc7/sa_011_03_window_pair_table_map_result.png",
+  "source": "docs/SA-011/closeout/gui_usability/03_window_pair_table_map_result.png",
+  "source_revision": "e06f6a3",
+  "sha256": "8b82a63a210a7b3508e78f390f3dae77aae03b7871e75d21ac5211d26cdb1bc5",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Resistance Explorer: ranked pair table and discrete resistance map legend (PASSIVE_LINEAR, PAIR_EQUIPOTENTIAL), scripted SA-011 closeout session.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_011_03_window_map_view.png",
+  "source": "docs/SA-011/closeout/gui_usability/03_window_map_view.png",
+  "source_revision": "e06f6a3",
+  "sha256": "5d2f3d1a6eed2a398fd30d32cc92178441d330b1b4020810d0618e3c4cd69b50",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Resistance Explorer: reference-to-candidate resistance map drawn on Metal3, scripted SA-011 closeout session.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_012_01_fixed_scope.png",
+  "source": "docs/SA-012/closeout/gui_session/01_fixed_scope.png",
+  "source_revision": "e06f6a3",
+  "sha256": "d6792ce2fa2bababdb7e477beebe1bd5ba10b7426c45e018e12d85ffbd76fe4b",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Device + Metal3 co-design: fixed scope, legality table and per-net Metal3 budgets, scripted SA-012 closeout session.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_012_10_archived_rankings_em_per_mesh.png",
+  "source": "docs/SA-012/closeout/gui_session/10_archived_rankings_em_per_mesh.png",
+  "source_revision": "e06f6a3",
+  "sha256": "30c19e10b9652abc45ebca4f686e779c464eb001e74b649a6fa6e529ba9c7c76",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Device + Metal3 co-design: archived accepted rankings; resistance and scoped EM in separate tables per mesh.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_013_01_configuration.png",
+  "source": "docs/SA-013/wp6/gui_session/01_configuration.png",
+  "source_revision": "e06f6a3",
+  "sha256": "8fca4900ebd906b530ac30d7bd4cd3d3f8b4826b63b8021cac4fc30c12e1d803",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Multilayer & Via co-design: reference identity, resource contract and audited recipes, scripted SA-013 WP6 session.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_013_03_o25_contract_a_statuses.png",
+  "source": "docs/SA-013/wp6/gui_session/03_o25_contract_a_statuses.png",
+  "source_revision": "e06f6a3",
+  "sha256": "98b4a561a4204da0cb3e4658ffa71994405a4a767ebdf2a855c7055d0f5b6c5d",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Multilayer & Via co-design: O25 fixed-resource (Contract A) candidates shown NOT_REPRESENTABLE, never evaluated.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_013_04_o50_contract_b_candidates.png",
+  "source": "docs/SA-013/wp6/gui_session/04_o50_contract_b_candidates.png",
+  "source_revision": "e06f6a3",
+  "sha256": "38ebf42e471ddf85345df7882457fbbaa76cd62930a29df3fa7eebf58f7622e3",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Multilayer & Via co-design: O50 expanded-resource (Contract B) candidates with four separate statuses.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_013_10_o50_rankings_archived.png",
+  "source": "docs/SA-013/wp6/gui_session/10_o50_rankings_archived.png",
+  "source_revision": "e06f6a3",
+  "sha256": "afb867311ca7234820f657bd59a82d80cabefb18188191a0720cb735f828dd75",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Multilayer & Via co-design: archived O50 rankings, fixed and expanded resources kept apart.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_013_11_sensitivity_categories.png",
+  "source": "docs/SA-013/wp6/gui_session/11_sensitivity_categories.png",
+  "source_revision": "e06f6a3",
+  "sha256": "1efe9c7cbc525c68987ab9fb71d64b98fde77ba082d018ecaa6ef9a30e6865e6",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "Multilayer & Via co-design: sensitivity categories (verified, provisional, frozen-current indicator) never merged.",
+  "redactions": []
+ },
+ {
+  "file": "rc7/sa_013_O50_B_maps.png",
+  "source": "docs/SA-013/pilot/maps/O50_B_maps.png",
+  "source_revision": "e06f6a3",
+  "sha256": "0555eb36fdac2d4178058e3933ac3b6f72d027177be126038efaf54178a90535",
+  "edit": "none (byte copy)",
+  "capture": "scripted KLayout session (real application window, panel capture)",
+  "caption": "O50_B loss-density maps from the SA-013 pilot. These are loss maps, not sensitivity maps.",
+  "redactions": []
+ }
+]
