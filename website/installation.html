@@ -16,14 +16,14 @@
 <li>Extract the ZIP to a permanent folder, for example <code>C:\PEoC\peoc-layout-toolkit-0.5.0rc7</code>.</li>
 <li>Close KLayout. Back up any existing <code>%USERPROFILE%\KLayout\pymacros\PEoC_Probe_Resistance.lym</code>, then copy the macro there.</li>
 <li>Point the plug-in at the folder: <code>[Environment]::SetEnvironmentVariable('PEOC_REPO', 'C:\PEoC\peoc-layout-toolkit-0.5.0rc7', 'User')</code></li>
-<li>Start KLayout and open <strong>Tools &gt; Power-transistor resistance extractor</strong>. The window title shows the version. In rc7 the <strong>Workflow</strong> selector lists four workflows; the fifth, Metal3 optimisation, is a tab.</li>
+<li>Start KLayout and open <strong>Tools &gt; Power-transistor resistance extractor</strong>. The window title shows the version. In rc7 the <strong>Workflow</strong> selector lists four workflows; Metal3 optimisation is a tab within Manual probes.</li>
 </ol>
-<h2 id="upgrade">Upgrade and rollback</h2>
+<section><h2>Check example availability</h2><p>Confirm the extracted folder contains Examples/sa003_nmos/NMOS_NG1_W5_L013.gds before following the nonlinear quick start. Install the pinned PSP runtime and load verified settings. Other examples may require the full authorised clone; the website does not redistribute GDS files. The published package contents and checksum have not been independently rechecked in this documentation update.</p><p><a href="examples.html#use-case-catalogue">Choose an example</a> · <a href="manual.html#known-gui-issues">Known rc7 GUI issues</a></p></section><h2 id="upgrade">Upgrade and rollback</h2>
 <p><strong>Upgrade.</strong> Repeat steps 1–4 for a new folder and keep the old folder. The macro is unchanged between rc6 and rc7, so changing <code>PEOC_REPO</code> is the actual switch. KLayout settings and co-design job records are kept.</p>
 <p><strong>Rollback.</strong> Point <code>PEOC_REPO</code> back at the previous folder and restart KLayout; the title shows the previous version.</p>
 <h2 id="uninstall">Uninstall</h2>
 <p>Delete the macro file and the <code>PEOC_REPO</code> user variable, then delete the extracted folder.</p>
 <h2 id="collaborators">Collaborators with a repository clone</h2>
 <p>Authorised collaborators can update a clean clone with a fast-forward pull of the integration branch and restart KLayout. The clone also contains demonstration layouts that are not redistributed in the release package.</p>
-<p>These steps were verified for rc7 before release in disposable KLayout homes: fresh install, rollback to rc6, upgrade from rc6 and uninstall. See <a href="manual.html#rc7-workflows">the five workflows</a> for what to do next.</p>
+<p>These steps were verified for rc7 before release in disposable KLayout homes: fresh install, rollback to rc6, upgrade from rc6 and uninstall. See <a href="manual.html#rc7-workflows">the four selectable workflows</a> for what to do next.</p>
 </main></div><footer><div class="wrap"><div><strong>PEoC Extractor</strong><br/>academic pre-release · v0.5.0rc7 · 17 Dec 2026<br/>Not silicon-validated · Not for sign-off</div><div><a href="references.html">References &amp; provenance</a> · <a href="validation.html#known-limitations">Limitations</a><br/>Developed in the context of the KU Leuven Power Electronics on Chip course.<br/>Not an official university or foundry product.</div></div></footer></body></html>
