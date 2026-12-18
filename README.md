@@ -2,7 +2,7 @@
 
 ## Project links
 
-- [Academic website](https://jduroncortiz.github.io/peoc-layout-toolkit-website/)
+- [Academic website](https://peoc-vlj.github.io/peoc-layout-toolkit-website/)
   — public documentation and scientific results.
 - [Software source repository](https://github.com/Jduroncortiz/peoc-layout-toolkit)
   — private; access restricted to authorised collaborators.
